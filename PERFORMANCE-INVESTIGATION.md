@@ -1,6 +1,6 @@
 # Static runtime footprint and iPhone performance investigation
 
-**Status: diagnostic only, not an iPhone performance result.** Source: `app/F8361-welcome-runtime-manifest.json` from the public SEATVISION commit `d63ed5810a955b28498f5607e52b67b8a91fd725`, checked on 29 December 2026. All measurements below are the manifest's uncompressed *file sizes*, **not** transferred bytes or first-load bytes.
+**Status: diagnostic only, not an iPhone performance result.** Source: `app/F8361-welcome-runtime-manifest.json` from the public SEATVISION commit `d63ed5810a955b28498f5607e52b67b8a91fd725`, checked on 29 December 2026. All measurements below are the manifest's stored *file sizes*, before any additional HTTP transfer encoding; image and audio formats may already be compressed. These are **not** measured transfer bytes or first-load bytes.
 
 ## Source-backed asset inventory
 
