@@ -1,9 +1,30 @@
-name: Deploy to GitHub Pages
+name: Publish to GitHub Pages (release approval required)
 
+# IMPORTANT: no push trigger. Changing main must not publish the app.
+# This workflow is deliberately blocked until all three owner-attested gates
+# are checked, an approval record is supplied, and the complete QA job passes.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
+    inputs:
+      release_approval_record:
+        description: 'Link or identifier for a documented owner release decision covering the exact commit'
+        type: string
+        required: true
+      physical_iphone_accepted:
+        description: 'Physical iPhone acceptance and performance evidence recorded and approved'
+        type: boolean
+        required: true
+        default: false
+      asset_rights_accepted:
+        description: 'Every shipped asset and model licence independently verified and recorded'
+        type: boolean
+        required: true
+        default: false
+      product_ux_accepted:
+        description: 'Seat/price disclosures, accessibility and first-time-user acceptance approved'
+        type: boolean
+        required: true
+        default: false
 
 permissions:
   contents: read
@@ -15,9 +36,29 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  verify-owner-approval:
+    if: >-
+      ${{ !github.event.repository.private
+          && inputs.physical_iphone_accepted
+          && inputs.asset_rights_accepted
+          && inputs.product_ux_accepted
+          && inputs.release_approval_record != '' }}
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Record approval evidence
+        env:
+          APPROVAL_RECORD: ${{ inputs.release_approval_record }}
+        run: |
+          echo "Owner approval record: $APPROVAL_RECORD" >> "$GITHUB_STEP_SUMMARY"
+          echo "Release commit: $GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
+          echo "Manual approval is not independent evidence; verify its record before release." >> "$GITHUB_STEP_SUMMARY"
+
+  qa:
+    needs: verify-owner-approval
+    uses: ./.github/workflows/qa.yml
+
   deploy:
-    # On the free plan GitHub Pages needs a public repository, so the job runs only once the repository is public.
-    if: ${{ !github.event.repository.private }}
+    needs: qa
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     environment:
@@ -31,6 +72,6 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: app
-      - name: Deploy
+      - name: Deploy only after evidence and QA
         id: deployment
         uses: actions/deploy-pages@v4
