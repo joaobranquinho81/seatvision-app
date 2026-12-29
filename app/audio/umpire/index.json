@@ -1,0 +1,639 @@
+{
+ "voice": "bf_isabella",
+ "speed": 0.92,
+ "lang": "en-gb",
+ "model": "open-source text-to-speech model; weights Apache-2.0",
+ "treatment": "band 150 Hz-7.5 kHz; synthetic room reverb -14 dB, RT60 1.1 s, seed 20270641; -20 dBFS RMS, peak -1 dBFS; AAC mono 24 kHz 40 kbit/s",
+ "calls": {
+  "Advantage, Brooks.": {
+   "file": "c-9c4f4f7cd8.m4a",
+   "seconds": 2.211,
+   "speech": 1.411,
+   "sha256": "68e08bc534a2f2984a1ebb959d25f140d3b4cc7205d6236e1215f74f71af50a6"
+  },
+  "Advantage, Ellis.": {
+   "file": "c-bb6b6e2c83.m4a",
+   "seconds": 2.151,
+   "speech": 1.351,
+   "sha256": "f847411e3feb0750533d778b8900ebc1d2cb37fc0c09a5314d6b7265cf1c93f6"
+  },
+  "Deuce.": {
+   "file": "c-d0ba67d01b.m4a",
+   "seconds": 2.004,
+   "speech": 1.204,
+   "sha256": "0610cefa4e52e7c146aa27ec5cc251813913d225274e01aa9b2c21fac9282f54"
+  },
+  "Double fault. Advantage, Brooks.": {
+   "file": "c-37ca7e6729.m4a",
+   "seconds": 2.906,
+   "speech": 2.106,
+   "sha256": "4d23fd09396e31545879295174025e94caad9ebb21852008dd4f0a8ae8176452"
+  },
+  "Double fault. Advantage, Ellis.": {
+   "file": "c-9142fcf8ce.m4a",
+   "seconds": 2.842,
+   "speech": 2.042,
+   "sha256": "e862ad601d7cb13c306aebd3134e67702d7533b8053de4243c4ab84507cb4bc8"
+  },
+  "Double fault. Deuce.": {
+   "file": "c-ba69dcf21a.m4a",
+   "seconds": 2.34,
+   "speech": 1.54,
+   "sha256": "8f5a8fe086a17a553bbb2783bbca3a415b5e8879622c42ddd7b021cd1f0f23f2"
+  },
+  "Double fault. Fifteen all.": {
+   "file": "c-e5588ac283.m4a",
+   "seconds": 2.707,
+   "speech": 1.907,
+   "sha256": "fdae7248252a41bb4547fb89dfd141d25525d3405ba1c1968d8419cace2485e4"
+  },
+  "Double fault. Game, Brooks. Brooks leads four games to two.": {
+   "file": "c-23dfac1550.m4a",
+   "seconds": 4.459,
+   "speech": 3.659,
+   "sha256": "957b9914817cbafbde07f76ecde02ffe9dc598af633e9f9564355fbb39f58c1b"
+  },
+  "Double fault. Game, Ellis. Ellis leads three games to one.": {
+   "file": "c-2e662cf43a.m4a",
+   "seconds": 4.471,
+   "speech": 3.671,
+   "sha256": "bd025f6ccc461140fb461248605613300b05899beb9b9d6c98619d69c82264b0"
+  },
+  "Double fault. Love, thirty.": {
+   "file": "c-4ee27d7d73.m4a",
+   "seconds": 2.749,
+   "speech": 1.949,
+   "sha256": "dda7e25d345c3136a05ac96eff207cf2d1e1a64bb67366f77512a33bf1e38dcb"
+  },
+  "Fault.": {
+   "file": "c-cdc7876273.m4a",
+   "seconds": 1.909,
+   "speech": 1.109,
+   "sha256": "4517b97a0babc1257ac22cca53bfb72ce723f57baab2163c811dfc1816d433b3"
+  },
+  "Fifteen all.": {
+   "file": "c-4e84151760.m4a",
+   "seconds": 1.98,
+   "speech": 1.18,
+   "sha256": "25eb03ed62497d6b4361d4c48435b5a6f595a965270d39421a6f903f4ae9ea07"
+  },
+  "Fifteen, forty.": {
+   "file": "c-40f64eac97.m4a",
+   "seconds": 2.244,
+   "speech": 1.444,
+   "sha256": "69058c9b56d15d1d70e783a65f63ae4555d63b5ac7f235ab1a533574eb4b65ff"
+  },
+  "Fifteen, love.": {
+   "file": "c-fbce9b36f9.m4a",
+   "seconds": 2.149,
+   "speech": 1.349,
+   "sha256": "a093d16fb552d1633f9b618ea1aaf0b4e80b59c36eeb23a8d65c3bbf7560c947"
+  },
+  "Fifteen, thirty.": {
+   "file": "c-651e3dacf8.m4a",
+   "seconds": 2.299,
+   "speech": 1.499,
+   "sha256": "4171e0e20bc30e39b11beea72fcd297e845d04e123d86a4b1ac52038fb8b998b"
+  },
+  "Five, four, Ellis.": {
+   "file": "c-13bfea7c54.m4a",
+   "seconds": 2.236,
+   "speech": 1.436,
+   "sha256": "664a125bdfc2ce7b1289d02772c5e6abb2e2e607868b9179f24343e05b73d0a0"
+  },
+  "Five, zero, Ellis.": {
+   "file": "c-d337ca0830.m4a",
+   "seconds": 2.274,
+   "speech": 1.474,
+   "sha256": "510118feffae74f96afbcb305dd127d36663c128a3520aad37e519e8a1459b5e"
+  },
+  "Forty, fifteen.": {
+   "file": "c-e8aab02946.m4a",
+   "seconds": 2.224,
+   "speech": 1.424,
+   "sha256": "57467f888dba6c43e0e440b555e6e367606ab33cdf0920606bc2afd11351670a"
+  },
+  "Forty, love.": {
+   "file": "c-961090a249.m4a",
+   "seconds": 2.06,
+   "speech": 1.26,
+   "sha256": "31ec6c06e543476ae298a86e35a94638d6299205efcd3dd1bbb383048864e8ea"
+  },
+  "Forty, thirty.": {
+   "file": "c-0dc9a91b28.m4a",
+   "seconds": 2.249,
+   "speech": 1.449,
+   "sha256": "fae33392df1914880e16f1c92c93e9db23431be265b396b551f2f7799213d91b"
+  },
+  "Four all.": {
+   "file": "c-a067ffcac3.m4a",
+   "seconds": 1.832,
+   "speech": 1.032,
+   "sha256": "19c0cbca14b8cf1717a32a579f180a72f9047a22a63719cd05a12b212e548cb4"
+  },
+  "Four, three, Brooks.": {
+   "file": "c-20e8aceae5.m4a",
+   "seconds": 2.24,
+   "speech": 1.44,
+   "sha256": "cdd1947b597b7b43258840f2d9580aece052e08a90c31738423ce1ed065965b3"
+  },
+  "Four, two, Brooks.": {
+   "file": "c-8433ea5b75.m4a",
+   "seconds": 2.207,
+   "speech": 1.407,
+   "sha256": "1d42470875635f0640119ea0b7acaefc20149707237f174db81191773a715927"
+  },
+  "Four, zero, Ellis.": {
+   "file": "c-ea6537214a.m4a",
+   "seconds": 2.267,
+   "speech": 1.467,
+   "sha256": "3a5424b84ea85c152b0a5d03d097b7a1d65758af41d6a5f00ae76c508bedf3ba"
+  },
+  "Game and first set, Ellis.": {
+   "file": "c-607f9d6475.m4a",
+   "seconds": 2.492,
+   "speech": 1.692,
+   "sha256": "9fc310249112777716efc5c4c7e562061df88148fdd78b2ee29d584e5d36c1b7"
+  },
+  "Game and second set, Ellis.": {
+   "file": "c-54a1cacb62.m4a",
+   "seconds": 2.587,
+   "speech": 1.787,
+   "sha256": "7ce8fa0c9b29419ed52c28ebc795542754cf100937a61c0794a3c0e9be2e1e57"
+  },
+  "Game, Brooks. Brooks leads five games to four.": {
+   "file": "c-0e6b6f71f2.m4a",
+   "seconds": 3.598,
+   "speech": 2.798,
+   "sha256": "c1c03ab852c4edd62286e4d161f114381219efcd77471185df7b3e2305f2c5fd"
+  },
+  "Game, Brooks. Brooks leads five games to three.": {
+   "file": "c-f64536075b.m4a",
+   "seconds": 3.678,
+   "speech": 2.878,
+   "sha256": "331ad76e8c63b8921d2ac71c4e0d7c9ef162fa1c150911c8dc3d1eec8568d7ff"
+  },
+  "Game, Brooks. Brooks leads four games to love.": {
+   "file": "c-b403b58f8f.m4a",
+   "seconds": 3.499,
+   "speech": 2.699,
+   "sha256": "98626ad2f9f7d9165525ec63f95a3fe891af8c57dba87255fbf3412afb7679e7"
+  },
+  "Game, Brooks. Brooks leads four games to three.": {
+   "file": "c-dc12548687.m4a",
+   "seconds": 3.509,
+   "speech": 2.709,
+   "sha256": "b6e9cfa750ddb3f150b40f6b96f07853fd2a08cc8161d334f12e58089bee1b72"
+  },
+  "Game, Brooks. Brooks leads one game to love.": {
+   "file": "c-97ff58dec7.m4a",
+   "seconds": 3.486,
+   "speech": 2.686,
+   "sha256": "5ef4da5b8b23db24ec2badbfe1f5abe6f0aa7bf0440be6d89cc660a5e0148092"
+  },
+  "Game, Brooks. Brooks leads six games to five.": {
+   "file": "c-a6fb7d80e8.m4a",
+   "seconds": 3.643,
+   "speech": 2.843,
+   "sha256": "517ff17120678c2bcdf36244359d705d0371b5853c750a4fadd5216dc2f200d6"
+  },
+  "Game, Brooks. Brooks leads three games to love.": {
+   "file": "c-2c53e23600.m4a",
+   "seconds": 3.573,
+   "speech": 2.773,
+   "sha256": "ffa3396acd88cf8618cadbcfa8d52b0eb5e70ef7579d85f8cd77c3bc9d0f10d1"
+  },
+  "Game, Brooks. Ellis leads five games to three.": {
+   "file": "c-9068ced5bf.m4a",
+   "seconds": 3.583,
+   "speech": 2.783,
+   "sha256": "6d251d4d5e455b5464a6d1847fe1cd2f79a880842cca2b6701745abec79b030d"
+  },
+  "Game, Brooks. Ellis leads five games to two.": {
+   "file": "c-5445aa623b.m4a",
+   "seconds": 3.53,
+   "speech": 2.73,
+   "sha256": "d6d930614adb8a8500ffe5b51c6030550d910fb99f0ae4d922c31d5dfc516fa8"
+  },
+  "Game, Brooks. One game all.": {
+   "file": "c-a5c64583d6.m4a",
+   "seconds": 2.633,
+   "speech": 1.833,
+   "sha256": "38c977e28af93a4ac08266b851cee58ae71348a882848cbf026272e0c25325bf"
+  },
+  "Game, Brooks. Six games all. Tie-break.": {
+   "file": "c-538f0594f6.m4a",
+   "seconds": 3.455,
+   "speech": 2.655,
+   "sha256": "082b345556e12d7c36a54f69849c7568f0142884a32d7c604d21f326dc76b793"
+  },
+  "Game, Brooks. Two games all.": {
+   "file": "c-f808964817.m4a",
+   "seconds": 2.628,
+   "speech": 1.828,
+   "sha256": "d2fe83c9a44a6cfeefa835aee3bbcbbd66234834463a0d0602a216c321ae7cc2"
+  },
+  "Game, Ellis. Brooks leads four games to one.": {
+   "file": "c-6f47611e2c.m4a",
+   "seconds": 3.448,
+   "speech": 2.648,
+   "sha256": "30ad6ce35af3dc99805a633f7295397c27ee92d2018b6334aa662077c53cac4e"
+  },
+  "Game, Ellis. Brooks leads four games to three.": {
+   "file": "c-19074eb565.m4a",
+   "seconds": 3.495,
+   "speech": 2.695,
+   "sha256": "cf3dc1b894b75ed494e33472204353b07e13cb7d0a9a319925446cd1624dc4f2"
+  },
+  "Game, Ellis. Brooks leads four games to two.": {
+   "file": "c-f928ab0462.m4a",
+   "seconds": 3.445,
+   "speech": 2.645,
+   "sha256": "e723b72c98ea90e8511519d67a11a988cf5fbc9e3dfb5c9bb2269d80ebe74e78"
+  },
+  "Game, Ellis. Brooks leads three games to two.": {
+   "file": "c-31f6f006f6.m4a",
+   "seconds": 3.449,
+   "speech": 2.649,
+   "sha256": "002007b15e734c0ce8708f9aa13461ffbd4e716eff1e303a9b14ce931db19086"
+  },
+  "Game, Ellis. Brooks leads two games to one.": {
+   "file": "c-9c0efb09d5.m4a",
+   "seconds": 3.372,
+   "speech": 2.572,
+   "sha256": "d0a3cd6706e5425c5edb8f463f40da3ca6059b6b3c654e75f5b52b9c3440f989"
+  },
+  "Game, Ellis. Ellis leads five games to three.": {
+   "file": "c-fb186f8db3.m4a",
+   "seconds": 3.585,
+   "speech": 2.785,
+   "sha256": "1893223c9cf7622aa795522b896739ca10ad5006e4661a80912e320ed8e0928a"
+  },
+  "Game, Ellis. Ellis leads five games to two.": {
+   "file": "c-abc71ab7c6.m4a",
+   "seconds": 3.493,
+   "speech": 2.693,
+   "sha256": "90e3770cd856713348a193c4bf0c458600234b55df3fc4c68b3038cde5bf2bf3"
+  },
+  "Game, Ellis. Ellis leads four games to one.": {
+   "file": "c-e09e51df40.m4a",
+   "seconds": 3.391,
+   "speech": 2.591,
+   "sha256": "7f39e186956ff4731c3c17cd29dc03b134997fe022c12d93b1f18b6e6e816e02"
+  },
+  "Game, Ellis. Ellis leads four games to three.": {
+   "file": "c-a83cea8ab6.m4a",
+   "seconds": 3.484,
+   "speech": 2.684,
+   "sha256": "fbf3044f5209cc75851f9693e1a9d38a0841a7bae11f1bd689b4c83f9b10aa87"
+  },
+  "Game, Ellis. Ellis leads one game to love.": {
+   "file": "c-f4eb7acf68.m4a",
+   "seconds": 3.409,
+   "speech": 2.609,
+   "sha256": "3c8970943d8f418c93d138ef45364bd2728889faae4c12dab74d5fb57baca64e"
+  },
+  "Game, Ellis. Ellis leads six games to five.": {
+   "file": "c-cc6c274721.m4a",
+   "seconds": 3.559,
+   "speech": 2.759,
+   "sha256": "263be631e71e83368af3592bf484f709cedba08a19266a7d93d9471370ba8974"
+  },
+  "Game, Ellis. Ellis leads three games to two.": {
+   "file": "c-94cb8d717b.m4a",
+   "seconds": 3.423,
+   "speech": 2.623,
+   "sha256": "a14886ab5cf0f3a441e2ebec04612112c909cf6f2b1a060fc168baa19e90e197"
+  },
+  "Game, Ellis. Ellis leads two games to one.": {
+   "file": "c-4e60d04c90.m4a",
+   "seconds": 3.395,
+   "speech": 2.595,
+   "sha256": "28fb06a0c3a180a59d9146bd1472d9b030f784ca9babfe04e934535e2c4acb77"
+  },
+  "Game, Ellis. Five games all.": {
+   "file": "c-ac8c507628.m4a",
+   "seconds": 2.74,
+   "speech": 1.94,
+   "sha256": "da117db0ba0952907514f0f3c794287b23206e0faf1ab0b743f723508de0aabd"
+  },
+  "Game, Ellis. Four games all.": {
+   "file": "c-f7fe2b21fc.m4a",
+   "seconds": 2.644,
+   "speech": 1.844,
+   "sha256": "411710de69cc6a978dc79afde72351b436cab3b57b9c3ba0c86ace364fde48cf"
+  },
+  "Game, Ellis. One game all.": {
+   "file": "c-411d108e0a.m4a",
+   "seconds": 2.532,
+   "speech": 1.732,
+   "sha256": "2affa84e1e3e0d60a299d5bfcb41e084107234c0f4b32cb41265055970b7bbd8"
+  },
+  "Game, Ellis. Six games all. Tie-break.": {
+   "file": "c-343afbc60f.m4a",
+   "seconds": 3.406,
+   "speech": 2.606,
+   "sha256": "84c89a7249e36c7895f526d2e7e6c45d299235dcd0871fc699c88be831344acc"
+  },
+  "Game, Ellis. Three games all.": {
+   "file": "c-d2d0408ff4.m4a",
+   "seconds": 2.622,
+   "speech": 1.822,
+   "sha256": "b7cba886a70c10b25c06a4c7b77eb4448c526708e600765ee185d84f2a5df12f"
+  },
+  "Game, set and match, Ellis.": {
+   "file": "c-6e0bfba9c4.m4a",
+   "seconds": 2.717,
+   "speech": 1.917,
+   "sha256": "8c19c72abc68c41ce486a142442265e0f157a04c42420b59c766b49028bc4ac9"
+  },
+  "Ladies and gentlemen, the next match is about to begin.": {
+   "file": "c-0e9dd35668.m4a",
+   "seconds": 4.15,
+   "speech": 3.35,
+   "sha256": "dba2db5782afcb87b1fa71c975dd137e9df38e27fdd52cc5a7dd0b469cea4f7d"
+  },
+  "Love, fifteen.": {
+   "file": "c-ccebe63417.m4a",
+   "seconds": 2.163,
+   "speech": 1.363,
+   "sha256": "6537b518d13376857ed73be6b051614b2150291fdcd3e8d44063530450a09018"
+  },
+  "Love, forty.": {
+   "file": "c-df28e188ea.m4a",
+   "seconds": 2.08,
+   "speech": 1.28,
+   "sha256": "6d8b92b482c1969894b34969322a89e56977f509642b85e0773d068cdb2f91c7"
+  },
+  "Love, thirty.": {
+   "file": "c-fe66776c68.m4a",
+   "seconds": 2.116,
+   "speech": 1.316,
+   "sha256": "bc48390ee563631ade4b1eb90cfd59d14fafde70ec952a78f699d5f07b912f04"
+  },
+  "One, zero, Ellis.": {
+   "file": "c-67a36192d8.m4a",
+   "seconds": 2.225,
+   "speech": 1.425,
+   "sha256": "f458f04aa2aec89ad2fe376d25744dad92a4e08f2a99acbc33d7dbe6b352da0f"
+  },
+  "Out. Advantage, Brooks.": {
+   "file": "c-fe2cd3612d.m4a",
+   "seconds": 2.524,
+   "speech": 1.724,
+   "sha256": "4be63560d418b09da24d70179572fa344d21f68281d76d54ac6fb83cda76f743"
+  },
+  "Out. Advantage, Ellis.": {
+   "file": "c-cfa4001d1d.m4a",
+   "seconds": 2.455,
+   "speech": 1.655,
+   "sha256": "7fbf545b3925488586fa89e91f2ab84f82b558b716e0f934f96d3e3e80aef229"
+  },
+  "Out. Deuce.": {
+   "file": "c-5f0dc8b33a.m4a",
+   "seconds": 1.885,
+   "speech": 1.085,
+   "sha256": "d8cedbf7e606818b1c035ba210a0642e173cda8b075edc974c698600d66b0ac3"
+  },
+  "Out. Fifteen all.": {
+   "file": "c-cc93c9aede.m4a",
+   "seconds": 2.203,
+   "speech": 1.403,
+   "sha256": "e6155fa730a6d84f7371c811d52f2229a041e1b4dc940d73f9eddf48a8606f60"
+  },
+  "Out. Fifteen, forty.": {
+   "file": "c-70f87e9dfd.m4a",
+   "seconds": 2.466,
+   "speech": 1.666,
+   "sha256": "0696bd6bd98e6b3d4c18c85264f1fc74051d3ab85457856e69a6c6081ba6c7e4"
+  },
+  "Out. Fifteen, love.": {
+   "file": "c-e06d3c5cd3.m4a",
+   "seconds": 2.291,
+   "speech": 1.491,
+   "sha256": "1d03f4dc95fe4c7f0b573097cf356de39510303803a62bc39d5784f76c4f4176"
+  },
+  "Out. Fifteen, thirty.": {
+   "file": "c-66315ce269.m4a",
+   "seconds": 2.443,
+   "speech": 1.643,
+   "sha256": "fc01e980b7c5d9355ce337551aafee708a1700303a7eb11cffc8e2e5b6613205"
+  },
+  "Out. Forty, fifteen.": {
+   "file": "c-90bc19c54c.m4a",
+   "seconds": 2.389,
+   "speech": 1.589,
+   "sha256": "5686f2aecd6d9b5b5bd1bf81614e8ad944b3461a5b8594a9d3fbfe5f5b24e2f4"
+  },
+  "Out. Forty, love.": {
+   "file": "c-cff0400e27.m4a",
+   "seconds": 2.29,
+   "speech": 1.49,
+   "sha256": "a44222197f3e53523a047eeabd54b0d80d91d0c1ea7a84106e55162fc894bcb3"
+  },
+  "Out. Forty, thirty.": {
+   "file": "c-8e82fd94b4.m4a",
+   "seconds": 2.424,
+   "speech": 1.624,
+   "sha256": "291a31ff7e49ec56e4586f9686bc63c1f27d642f384192ec2b514fc03f4a3190"
+  },
+  "Out. Game, Brooks. Brooks leads five games to four.": {
+   "file": "c-60a0100eaa.m4a",
+   "seconds": 4.124,
+   "speech": 3.324,
+   "sha256": "efd2857826fb024a13b950e40ccb818fcdf472ea9f37f40ddb742acf34431c29"
+  },
+  "Out. Game, Brooks. Brooks leads one game to love.": {
+   "file": "c-3e0a4cac29.m4a",
+   "seconds": 3.995,
+   "speech": 3.195,
+   "sha256": "45e685ce068c472265be06ff123b6edc8cc4b7e4193e2bfa9d7e57864c4d8842"
+  },
+  "Out. Game, Brooks. Brooks leads three games to one.": {
+   "file": "c-1232f11248.m4a",
+   "seconds": 4.208,
+   "speech": 3.408,
+   "sha256": "2ed46e9c730b157edc5a3f77d116adb428ccb0ed36e69faf2d72307ea481294c"
+  },
+  "Out. Game, Brooks. Brooks leads two games to love.": {
+   "file": "c-fe8861c11b.m4a",
+   "seconds": 4.103,
+   "speech": 3.303,
+   "sha256": "5a0607037f60003ff398648d00e2941a1010defb62b91620603a77431c0db786"
+  },
+  "Out. Game, Brooks. Three games all.": {
+   "file": "c-9cdb9ee958.m4a",
+   "seconds": 2.978,
+   "speech": 2.178,
+   "sha256": "3a03d586f3b85eaedddff120419195a90ae918def473f12272387962b2ee94e4"
+  },
+  "Out. Game, Ellis. Brooks leads five games to four.": {
+   "file": "c-15d69e6995.m4a",
+   "seconds": 4.168,
+   "speech": 3.368,
+   "sha256": "cc9b2f0dade3f82389bb38544434983e871e3ccc927dddbbb10fb6c35a3c572c"
+  },
+  "Out. Game, Ellis. Ellis leads five games to one.": {
+   "file": "c-a7d7702d68.m4a",
+   "seconds": 4.016,
+   "speech": 3.216,
+   "sha256": "2eb3cea359b002e0ef794efc3e360b959f85096219907a5049f47546845dd348"
+  },
+  "Out. Game, Ellis. Ellis leads four games to two.": {
+   "file": "c-72310148ff.m4a",
+   "seconds": 3.88,
+   "speech": 3.08,
+   "sha256": "c032bd38865c66aae43d792f396ec2cc1d3f9435625b979ab92b57621e180576"
+  },
+  "Out. Game, Ellis. Ellis leads two games to one.": {
+   "file": "c-9c02f33a47.m4a",
+   "seconds": 3.874,
+   "speech": 3.074,
+   "sha256": "69d1e25f43c78ce43a43285a526b015cf6f708a975fd7cb42a7df351a92e64aa"
+  },
+  "Out. Game, Ellis. Five games all.": {
+   "file": "c-fc331017bb.m4a",
+   "seconds": 2.943,
+   "speech": 2.143,
+   "sha256": "980fd44297d56c1141759de19cfa93efbf6cd54bc07e2635a7b4f146121b3228"
+  },
+  "Out. Game, set and match, Ellis.": {
+   "file": "c-72a4f9df60.m4a",
+   "seconds": 2.895,
+   "speech": 2.095,
+   "sha256": "4ccacf94884cb59d8130ba5884522db29b5d3b76e4060c696a7bb8523c7e8bbb"
+  },
+  "Out. Love, fifteen.": {
+   "file": "c-a2bcf1d28e.m4a",
+   "seconds": 2.278,
+   "speech": 1.478,
+   "sha256": "63d0d12030433724f6a04a8c3edd0697ccb7b9d0319ab87866f7af745860528b"
+  },
+  "Out. Love, forty.": {
+   "file": "c-36f3173434.m4a",
+   "seconds": 2.328,
+   "speech": 1.528,
+   "sha256": "fc758cd5a3c7839872ef3cfe3e8ea2c1776907bc36a79cbae60df04776ad217d"
+  },
+  "Out. Love, thirty.": {
+   "file": "c-ffa80bab37.m4a",
+   "seconds": 2.303,
+   "speech": 1.503,
+   "sha256": "96d15ba30e49db41b9ddaa275be12a514da7c351a64088428f1149f81e1a4d3e"
+  },
+  "Out. One, zero, Brooks.": {
+   "file": "c-738c16a510.m4a",
+   "seconds": 2.494,
+   "speech": 1.694,
+   "sha256": "24c9fc0f73f45ff03af013bd4459bee656e60716be3b70890484519de2204064"
+  },
+  "Out. Thirty all.": {
+   "file": "c-c77dd70e69.m4a",
+   "seconds": 2.153,
+   "speech": 1.353,
+   "sha256": "ce66d6fbdf16f5acb4105d6a9ea2a80661ccfd15fe8872716113b7a0239ee446"
+  },
+  "Out. Thirty, fifteen.": {
+   "file": "c-821b853528.m4a",
+   "seconds": 2.4,
+   "speech": 1.6,
+   "sha256": "e8817b9d86a65c30737ee03770b2c002c8d53dab150fcda72487d49e6c63f9e8"
+  },
+  "Out. Thirty, forty.": {
+   "file": "c-2663d46788.m4a",
+   "seconds": 2.476,
+   "speech": 1.676,
+   "sha256": "86290d10dc8c146e0ed979a65a92a8cb0209f125071352c968cc1d787dc93e78"
+  },
+  "Out. Thirty, love.": {
+   "file": "c-a7b9d7aae8.m4a",
+   "seconds": 2.295,
+   "speech": 1.495,
+   "sha256": "499188541ed2049c5ab611715adc1ac44f0500db63b1497badc4c213dfca80cd"
+  },
+  "Out. Two, zero, Brooks.": {
+   "file": "c-218c938212.m4a",
+   "seconds": 2.44,
+   "speech": 1.64,
+   "sha256": "5f5a3fa0e06e495bdb274a5f4e2dad184087844b49789ce358e64575de263ca1"
+  },
+  "Quiet, please.": {
+   "file": "c-1e514b83ec.m4a",
+   "seconds": 2.04,
+   "speech": 1.24,
+   "sha256": "b4562919099f78a83244acfa7434b789165b663cd88011eead11da1d1fcd42b5"
+  },
+  "Six, four, Ellis.": {
+   "file": "c-2eb0281459.m4a",
+   "seconds": 2.138,
+   "speech": 1.338,
+   "sha256": "3e712c45070beebe263562662fb59a1a4e0f893266937803ce9c0e18dceca3b3"
+  },
+  "Six, zero, Ellis.": {
+   "file": "c-31bf546cfa.m4a",
+   "seconds": 2.288,
+   "speech": 1.488,
+   "sha256": "d6fba00f98e7d45dcb5e4a6f788f4df9047e409f25fa3501cd214da2e50c7df0"
+  },
+  "Thirty all.": {
+   "file": "c-f390bf55d3.m4a",
+   "seconds": 1.943,
+   "speech": 1.143,
+   "sha256": "00bc2303079b96eacfada965a026cf2463dcca8006efe01f65404d911329175a"
+  },
+  "Thirty, fifteen.": {
+   "file": "c-5f3e53da6c.m4a",
+   "seconds": 2.284,
+   "speech": 1.484,
+   "sha256": "d2cd031ab02f8f4626fffa83f7cc005424fadaa62d299fe11c5e01f84353b647"
+  },
+  "Thirty, forty.": {
+   "file": "c-3b2d46740e.m4a",
+   "seconds": 2.235,
+   "speech": 1.435,
+   "sha256": "1fc39aa83a846fe3c59b6201de21078c69aabe1f57c418d31ce687e50d1a7307"
+  },
+  "Thirty, love.": {
+   "file": "c-5e3edad026.m4a",
+   "seconds": 2.056,
+   "speech": 1.256,
+   "sha256": "962e128a5b00cc1ed2dbf2269ebdd1719b84af16704ab6dc5f520a70f23ce00d"
+  },
+  "Three, one, Brooks.": {
+   "file": "c-6311b02fed.m4a",
+   "seconds": 2.249,
+   "speech": 1.449,
+   "sha256": "75b06627afe0a55c8caab1c8867bf7d669a6e9ae9ca2bc5089f7c0ac5514e94e"
+  },
+  "Three, two, Brooks.": {
+   "file": "c-a532dcbfe4.m4a",
+   "seconds": 2.201,
+   "speech": 1.401,
+   "sha256": "2914317821131757c9f89b06096e5c6d7b6625968bafbaed9235ef3bdeeff2b2"
+  },
+  "Three, zero, Brooks.": {
+   "file": "c-57f8bd20ba.m4a",
+   "seconds": 2.361,
+   "speech": 1.561,
+   "sha256": "fac38fc17202aa06e40c6be4b7144e016c2d40af955bcb1518d8ecc78eca329f"
+  },
+  "Three, zero, Ellis.": {
+   "file": "c-9c018f4b78.m4a",
+   "seconds": 2.254,
+   "speech": 1.454,
+   "sha256": "f96d39aa6a801449b1b44b063ede30f9bf7f86cb5ff3d2172cbb9438d5fcd5b7"
+  },
+  "Time.": {
+   "file": "c-f340c91631.m4a",
+   "seconds": 1.612,
+   "speech": 0.812,
+   "sha256": "2dffc9ba9afda909d11ef5cbc2c28c762e9cf98cc5c1d28bcfef04121f70ac6d"
+  },
+  "Two, zero, Ellis.": {
+   "file": "c-3c1dad45cf.m4a",
+   "seconds": 2.163,
+   "speech": 1.363,
+   "sha256": "0e78318c13dec5f7497cc1f33a3222769c2e0212afb7021d6efc524c2ddb22a3"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "key": "harper",
+    "base64_bytes": 5467800,
+    "binary_bytes": 4100849,
+    "sha256": "8daca6b605204e9df92484f077afbacd6e35637cc8fd742ed645fb8b7cefad57"
+  },
+  {
+    "key": "maya",
+    "base64_bytes": 5100840,
+    "binary_bytes": 3825629,
+    "sha256": "f5c10bd9891aac1a7163c9b766a517bdcd491b49fc10d76f6492bb590969a0ba"
+  },
+  {
+    "key": "sam",
+    "base64_bytes": 4785840,
+    "binary_bytes": 3589378,
+    "sha256": "8da722b6122fee10c565b17788498dddff4fb1bd94880becafcf4280ddc7e1b0"
+  }
+]

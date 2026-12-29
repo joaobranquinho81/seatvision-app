@@ -1,0 +1,13 @@
+{
+  "name": "seatvision-qa",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "qa": "node run.cjs"
+  },
+  "dependencies": {
+    "playwright": "1.63.0",
+    "pngjs": "7.0.0",
+    "axe-core": "4.10.3"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "seed": 1450769485,
+  "bakeMs": 1960,
+  "totalBytes": 3958202,
+  "files": [
+    {
+      "name": "court.webp",
+      "width": 1024,
+      "height": 2048,
+      "codec": "image/webp",
+      "quality": 1,
+      "psnrDb": null,
+      "maxRgbError": 0,
+      "alphaMismatch": 0,
+      "bytes": 3026852,
+      "sha256": "49a28ecec08fe42053c39d1b576bd393083b1bcd6dbb04787c190ae77312e863"
+    },
+    {
+      "name": "site.webp",
+      "width": 2048,
+      "height": 2048,
+      "codec": "image/webp",
+      "quality": 0.98,
+      "psnrDb": 43.82765309144873,
+      "maxRgbError": 57,
+      "alphaMismatch": 0,
+      "bytes": 821308,
+      "sha256": "e1d9cbd16dbce88ed3450d033b3469850327f7879b0760bdb0fd774f78bd3595"
+    },
+    {
+      "name": "mask.png",
+      "width": 2048,
+      "height": 2048,
+      "codec": "image/png",
+      "quality": 1,
+      "psnrDb": null,
+      "maxRgbError": 0,
+      "alphaMismatch": 0,
+      "bytes": 110042,
+      "sha256": "deed3037cc9e473ee52fbadad11cef28a6f6610655e1c92b25a101cd4f977c38"
+    }
+  ]
+}

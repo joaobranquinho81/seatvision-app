@@ -1,0 +1,67 @@
+{
+  "version": "F83.6.6",
+  "baseURL": "http://127.0.0.1:4173",
+  "entry": "/index.html?test=1",
+  "profiles": [
+    "iPhone 16 viewport / WebKit",
+    "Desktop Chrome / Chromium"
+  ],
+  "budgets": {
+    "landingMs": 3000,
+    "seatDrawMs": 3000,
+    "bootTimeoutMs": 45000,
+    "tapTargetPx": 44,
+    "heapGrowthBytes": 67108864,
+    "domGrowthNodes": 250,
+    "screenshotChangedFraction": 0.015,
+    "captureTimeoutMs": 30000,
+    "completeTimeoutMs": 45000
+  },
+  "selectors": {
+    "entry": ".ld-quick [data-go=\"cc\"]",
+    "landing": "#landing",
+    "screen": "#screen",
+    "plus": "#plus",
+    "minus": "#minus",
+    "reset": "#reset",
+    "change": "#change",
+    "map": "#map",
+    "timelineOpen": "#tmOpen",
+    "timelineClose": "#tmClose",
+    "timeline": "#f811Panel",
+    "sound": "#volume",
+    "pause": "#toggle",
+    "ticket": "#book",
+    "ticketDialog": ".tix",
+    "ticketClose": ".tix-done",
+    "official": ".seat-official",
+    "officialMap": "#tickets",
+    "clock": "#wc-second",
+    "seat": "#seatline",
+    "gangway": "#gangway",
+    "level": "#level",
+    "timeMode": "#tmMode",
+    "timeDay": "#tmDay",
+    "timeCourt": "#tmCourt",
+    "timeResults": "#tmResults",
+    "timeApply": "#tmApply",
+    "roofStatus": "#f83RoofStatus",
+    "roofOpen": "#f83OpenRoof",
+    "weather": "#f30Weather",
+    "deviceStart": "#f75Start",
+    "deviceExport": "#f75Export"
+  },
+  "views": [
+    108,
+    204,
+    515
+  ],
+  "officialTicketURL": "https://www.wimbledon.com/en_GB/tickets",
+  "notes": [
+    "WebKit on Linux approximates iPhone Safari, not real iOS. Chromium desktop is not necessarily branded Chrome.",
+    "3s is a local CI engineering budget, not evidence of physical mobile network speed.",
+    "No approved golden images yet: capture and compare distinct views; physical visual accuracy remains UNVERIFIED.",
+    "Heap API is optional; DOM growth is a cross-browser proxy only."
+  ],
+  "runtimeManifest": "F8361-welcome-runtime-manifest.json"
+}

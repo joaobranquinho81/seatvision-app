@@ -1,0 +1,54 @@
+name: Browser checks
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  browser-checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install the pinned test dependencies
+        working-directory: qa
+        run: npm ci --no-audit --no-fund --ignore-scripts
+      - name: Install Chromium and WebKit
+        working-directory: qa
+        run: npx playwright install --with-deps chromium webkit
+      - name: Stamp the version and commit into the app
+        run: node qa/stamp.cjs
+      - name: Serve the app and run the main suite
+        shell: bash
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 --directory app > /tmp/seatvision-server.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in {1..20}; do
+            if curl --fail --silent http://127.0.0.1:4173/index.html >/dev/null; then break; fi
+            sleep 1
+          done
+          npm --prefix qa run qa
+      - name: Write the summary
+        if: always()
+        shell: bash
+        run: |
+          if [ -f qa-results/summary.md ]; then
+            cat qa-results/summary.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "The checks did not complete. See the job log; no pass is inferred." >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if [ -f /tmp/seatvision-server.log ]; then mkdir -p qa-results && cp /tmp/seatvision-server.log qa-results/server.log; fi
+      - name: Upload the results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-check-results
+          path: qa-results/
+          if-no-files-found: warn
+          retention-days: 7

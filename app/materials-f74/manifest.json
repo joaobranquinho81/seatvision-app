@@ -1,0 +1,76 @@
+{
+  "sources": [
+    {
+      "file": "Grass005_1K-JPG.zip",
+      "source": "https://ambientcg.com/view?id=Grass005",
+      "license": "CC0 (source listing; supplied file identity by filename)",
+      "sha256": "58a7fb7f32c44a86879483325b62781d04e0ab8f70b0f70ede36c8f1726f8a22",
+      "bytes": 10442657
+    },
+    {
+      "file": "Grass005_1K-PNG.zip",
+      "source": "https://ambientcg.com/view?id=Grass005",
+      "license": "CC0 (source listing; supplied file identity by filename)",
+      "sha256": "2f9a3bea61f8d7740311b73aa166dd592247296ffda949ee469ae68dc1dec59b",
+      "bytes": 19315715
+    },
+    {
+      "file": "red_brick_4k.blend.zip",
+      "source": "https://polyhaven.com/a/red_brick",
+      "license": "CC0 (source listing; supplied file identity by filename)",
+      "sha256": "a1a8b7ee83b1a265e27468f0956f1a2b86cc69dd2f39c259a6764159c01e3cc6",
+      "bytes": 72106704
+    },
+    {
+      "file": "pavement_02_4k.blend.zip",
+      "source": "https://polyhaven.com/a/pavement_02",
+      "license": "CC0 (source listing; supplied file identity by filename)",
+      "sha256": "68e1393c83d7ac37184436ab99a7e06b0ea88ff5f45d49bdbfd0429aed068b95",
+      "bytes": 86173876
+    },
+    {
+      "file": "cloud_layers_4k.exr",
+      "source": "https://polyhaven.com/a/cloud_layers",
+      "license": "CC0 (source listing; supplied file identity by filename)",
+      "sha256": "e360fcf37e9e0afdd1ec566202f67b504f044da70fc8872794d647d87fff7eef",
+      "bytes": 25773020
+    },
+    {
+      "file": "573023__richwise__uk-springsummer-birdsong-loopable-1(1).wav",
+      "source": "https://freesound.org/people/richwise/sounds/573023/",
+      "license": "CC0 (source listing; supplied file identity by filename)",
+      "sha256": "c35b3c9341f7fdc49c93c08cb959c1d751e42c479c450066889ceb53c28e88ee",
+      "bytes": 56581884
+    }
+  ],
+  "runtime": {
+    "sky.jpg": {
+      "bytes": 128110,
+      "sha256": "ad6cc55235760c5bd142049a4afa25410d9090a40e78087b3d7bc446ab3cd96a"
+    },
+    "pavement_02.jpg": {
+      "bytes": 454619,
+      "sha256": "5de30eca5b68c79378b25285e7c66b527ff5bb88f9a51ca5e73503fd1cfb013b"
+    },
+    "grass-normal.jpg": {
+      "bytes": 349136,
+      "sha256": "4435389339dcf723ac8aba5dba9be0ea2bfa60e9bf78c3b9a13f4a16f18dd0bc"
+    },
+    "grass.jpg": {
+      "bytes": 351712,
+      "sha256": "bcd4bfa1af8c9b5e85afa2eccbbe3dff6c9b29a22866e6a41f80afc218f9ed98"
+    },
+    "birdsong.mp3": {
+      "bytes": 450866,
+      "sha256": "5ac41c3ae770c7890273a25f136c3d8c82fa8e898ee279bc32ebe08fe3361fad"
+    },
+    "pavement_02-normal.jpg": {
+      "bytes": 221691,
+      "sha256": "6ba786610822db2109e5cc5367a763dc568cb95d7e835100f85c611bce81f42b"
+    },
+    "red_brick-baked.jpg": {
+      "bytes": 216001,
+      "sha256": "bffb687f6273615264368931159e2522e72eac5ce4e7fbeacd4887e64beda4f7"
+    }
+  }
+}
