@@ -1,39 +1,62 @@
 name: Browser checks
 
 on:
+  pull_request:
+    branches: [main]
   workflow_dispatch:
+  workflow_call:
 
 permissions:
   contents: read
 
+# Cancel outdated PR tests when new commits arrive; never cancel an owner-triggered release check.
+concurrency:
+  group: seatvision-qa-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   browser-checks:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Install the pinned test dependencies
+      - name: Install pinned test dependencies
         working-directory: qa
         run: npm ci --no-audit --no-fund --ignore-scripts
-      - name: Install Chromium and WebKit
+      - name: Install browsers
         working-directory: qa
         run: npx playwright install --with-deps chromium webkit
       - name: Stamp the version and commit into the app
         run: node qa/stamp.cjs
-      - name: Serve the app and run the main suite
+      - name: Run main, match-clock and price suites
         shell: bash
         run: |
+          set +e
           python3 -m http.server 4173 --bind 127.0.0.1 --directory app > /tmp/seatvision-server.log 2>&1 &
           server=$!
           trap 'kill "$server" 2>/dev/null || true' EXIT
+          ready=0
           for i in {1..20}; do
-            if curl --fail --silent http://127.0.0.1:4173/index.html >/dev/null; then break; fi
+            if curl --fail --silent http://127.0.0.1:4173/index.html >/dev/null; then ready=1; break; fi
             sleep 1
           done
+          if [ "$ready" -ne 1 ]; then echo "::error::Local test server did not become ready"; exit 1; fi
           npm --prefix qa run qa
+          main_rc=$?
+          BASE=http://127.0.0.1:4173 node qa/m1-clock.cjs
+          clock_rc=$?
+          BASE=http://127.0.0.1:4173 COMMIT=$(git rev-parse HEAD) node qa/price-range-a1.cjs
+          price_rc=$?
+          echo "Main suite exit code: $main_rc"
+          echo "Clock suite exit code: $clock_rc"
+          echo "Price suite exit code: $price_rc"
+          if [ "$main_rc" -ne 0 ] || [ "$clock_rc" -ne 0 ] || [ "$price_rc" -ne 0 ]; then
+            echo "::error::Release QA failed; no deployment is permitted"
+            exit 1
+          fi
       - name: Write the summary
         if: always()
         shell: bash
@@ -41,10 +64,13 @@ jobs:
           if [ -f qa-results/summary.md ]; then
             cat qa-results/summary.md >> "$GITHUB_STEP_SUMMARY"
           else
-            echo "The checks did not complete. See the job log; no pass is inferred." >> "$GITHUB_STEP_SUMMARY"
+            echo "QA incomplete: no passing summary may be inferred." >> "$GITHUB_STEP_SUMMARY"
           fi
-          if [ -f /tmp/seatvision-server.log ]; then mkdir -p qa-results && cp /tmp/seatvision-server.log qa-results/server.log; fi
-      - name: Upload the results
+          if [ -f /tmp/seatvision-server.log ]; then
+            mkdir -p qa-results
+            cp /tmp/seatvision-server.log qa-results/server.log
+          fi
+      - name: Upload diagnostic results
         if: always()
         uses: actions/upload-artifact@v4
         with:
