@@ -9,6 +9,11 @@ on:
 permissions:
   contents: read
 
+# Cancel outdated PR tests when new commits arrive; never cancel an owner-triggered release check.
+concurrency:
+  group: seatvision-qa-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   browser-checks:
     runs-on: ubuntu-24.04
