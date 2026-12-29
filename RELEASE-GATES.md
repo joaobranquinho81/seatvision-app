@@ -25,7 +25,7 @@ This is a public portfolio prototype. A GitHub Pages deployment of commit `d63ed
 
 ### Material rights gaps to resolve
 
-- `app/audio/court/index.json` identifies Freesound author, clip page, purported CC0 licence and hashes. **The live licence of each original item and the connection to the redistributed audio must still be checked.**
+- `app/audio/court/index.json` identifies Freesound author, clip page, CC0 licence and hashes. **Seven referenced Freesound source pages (including birdsong) display CC0 in the current source review**; see [MEDIA-RIGHTS-REVIEW.md](MEDIA-RIGHTS-REVIEW.md). The connection to the redistributed binaries and underlying rights is **not yet independently verified**.
 - `app/audio/umpire/index.json` identifies a voice (`bf_isabella`) and broadly says “open-source text-to-speech model; weights Apache-2.0,” but **does not state the exact model name, version, source URL or proof that the resulting voice files may be redistributed on these terms**.
 - `app/materials-f74/manifest.json` identifies CC0 sources, links and hashes, but original package identity is partly asserted from filenames. Independently reconcile source snapshots/hashes and derived files.
 - `app/people.js`, visitor assets and animation references require individual provenance/reuse review, including any incompatible material buried inside third-party packs.
